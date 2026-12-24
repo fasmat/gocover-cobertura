@@ -58,7 +58,6 @@
 				"go.formatFlags": [
 					"-extra"
 				],
-				"go.lintTool": "golangci-lint-v2", // Temporary workaround until vscode-go supports golangci-lint v2
 				"go.lintFlags": [
 					"run",
 					"--issues-exit-code=0",
@@ -68,8 +67,7 @@
 					"--show-stats=false"
 				],
 				"go.toolsManagement.autoUpdate": true,
-				"go.toolsManagement.checkForUpdates": "local",
-				"go.useLanguageServer": true
+				"go.toolsManagement.checkForUpdates": "local"
 			},
 
 			// Add the IDs of extensions you want installed when the container is created.
