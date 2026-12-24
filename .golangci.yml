@@ -125,7 +125,14 @@ formatters:
       # Module path which contains the source code being formatted.
       module-path: github.com/fasmat/gocover-cobertura
       # Choose whether to use the extra rules.
-      extra-rules: true
+      extra:
+        # Groups function parameters with repeated types.
+        group-params: true
+        # Clothes naked returns in functions with named results.
+        clothe-returns: true
+        # Multi-line function calls with the opening parenthesis at the end of a line
+        # should place the closing parenthesis at the start of a line.
+        balance-calls: true
     golines:
       # Target maximum line length.
       max-len: 120

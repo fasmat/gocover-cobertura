@@ -1,7 +1,7 @@
 # See here for image contents: https://github.com/devcontainers/images/blob/v0.4.15/src/base-ubuntu/.devcontainer/Dockerfile
 
 # [Choice] Ubuntu version: ubuntu-24.04, ubuntu-22.04, ubuntu-20.04
-ARG VARIANT=ubuntu-24.04
+ARG VARIANT=ubuntu-26.04
 FROM mcr.microsoft.com/devcontainers/base:${VARIANT}
 
 # [Optional] Uncomment this section to install additional OS packages.
